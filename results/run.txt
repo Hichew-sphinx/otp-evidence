@@ -1,0 +1,16 @@
+observations=20 patterns=12
+P1   A  E03+E04
+P2   D  E06+N01
+P3   A  E04
+P4   D  N02+N03
+P5   A  E05
+P6   B  E07+N04
+P7   C  N05
+P8   D  N06
+P9   C  N07+N09
+P10  C  E09
+P11  C  N08
+P12  C  E08
+A=3 B=1 C=5 D=3
+abc: SHA-256 bytes=32 Base64 chars=44
+ungWv48Bz+pBQUDeXa4iI7ADYaOWF3qctBD/YfIAFa0=
